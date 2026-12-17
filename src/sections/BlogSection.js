@@ -6,7 +6,11 @@ import * as CSS from '../css/BlogSection.module.css';
 
 const query = graphql`
   query BlogQuery {
-    allMarkdownRemark(sort: { order: DESC, fields: [frontmatter___date] }, limit: 3) {
+    allMarkdownRemark(
+      sort: { order: DESC, fields: [frontmatter___date] }
+      filter: { frontmatter: { archived: { ne: true } } }
+      limit: 3
+    ) {
       edges {
         node {
           frontmatter {
