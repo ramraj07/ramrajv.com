@@ -27,6 +27,7 @@ const ContentBlock = ({ type, node }) => {
             </h2>
           </div>
           <div className={CSS.postDateTag}>
+            {node.frontmatter.archived && <span className={CSS.archivedLabel}>Archived</span>}
             <span className={CSS.postDate}>{node.frontmatter.date}</span>
           </div>
         </div>

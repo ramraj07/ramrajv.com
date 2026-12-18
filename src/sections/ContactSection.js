@@ -48,6 +48,11 @@ const ContactSection = () => (
                   ramraj@gmail.com
                 </FancyLink>
               </div>
+              <p className={CSS.archiveLink}>
+                <FancyLink to="/archive" internal>
+                  Archive of all essays
+                </FancyLink>
+              </p>
               <p className={CSS.contactDesc}>
                 The site was forked with permission from the design at &nbsp;
                 <a href="https://noahyamamoto.com/">noahyamamoto.com</a>.

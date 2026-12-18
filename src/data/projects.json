@@ -1,10 +1,21 @@
 [
   {
+    "title": "Arivali",
+    "description": "A small suite of backend-less web apps in plain HTML, CSS and JavaScript. It includes Live Commentary, which transcribes you as you talk and runs an AI feed of fact-checks, links and context alongside, and Dialogue, where two LLMs talk to each other. API keys stay in your browser.",
+    "link": "https://ramraj07.github.io/arivali/"
+  },
+  {
+    "title": "Timezoness",
+    "description": "A mobile-first time zone comparer, like the secondary time zone gutter in Google Calendar but with as many columns as you like. Scroll through time, tap to drop a marker across every zone, and see working, waking and night hours shaded at a glance.",
+    "link": "https://ramraj07.github.io/timezoness/"
+  },
+  {
     "title": "Tweetmap.live",
     "link": "https://youtu.be/dcH6tKmb6Bo",
-    "description":"As part of the Insight Data Sciences program, I built a site that ingested all the tweets from Florida during Hurricane Irma and extracted location information from them, so we can visualize flooding information in a map. The exciting project involved a combination of design, data engineering and data science work."
+    "description": "As part of the Insight Data Sciences program, I built a site that ingested all the tweets from Florida during Hurricane Irma and extracted location information from them, so we can visualize flooding information in a map. The exciting project involved a combination of design, data engineering and data science work."
   },
-  {    "title": "Structure-based superresolution",
+  {
+    "title": "Structure-based superresolution",
     "description": "My PhD lab specialized in advanced image processing for single molecule applications in biology. As part of this effort, we participated in the International Single Molecule Mocroscopy Localization Microscopy challenge and won first place in several categories. I was able to make some interesting insights on using prior information about biological structures that allowed a 100% improvement on our metrics.",
     "link": "https://github.com/ramraj07/structure-bassed-fitting"
   },
@@ -15,12 +26,12 @@
   },
   {
     "title": "Pebble watch notifications app",
-    "description":"An android app that served as a companion to the Pebble Canvas application, it allowed the user to send notifications to the Pebble watchface!",
-    "link":"https://play.google.com/store/apps/details?id=com.ramraj.pebblecanvasnotifications"
+    "description": "An android app that served as a companion to the Pebble Canvas application, it allowed the user to send notifications to the Pebble watchface!",
+    "link": "https://play.google.com/store/apps/details?id=com.ramraj.pebblecanvasnotifications"
   },
   {
     "title": "PubPapa.com",
-    "description":"A website that uses Microsoft Academic Graph to create profile pages for all the academics in the world.",
-    "link":"https://www.pubpapa.com"
+    "description": "A website that uses Microsoft Academic Graph to create profile pages for all the academics in the world.",
+    "link": "https://www.pubpapa.com"
   }
 ]
