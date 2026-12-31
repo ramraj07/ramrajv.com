@@ -14,3 +14,7 @@ gatsby develop --host 0.0.0.0
 ```
 
 Create new post PRs by creating issues (as owner); first line in comment should start `excerpt: blah blah`.
+
+## Archiving a post
+
+Add `archived: true` to a post's frontmatter. The post disappears from the home page and `/blog`, but its page still works and it stays listed (with an "Archived" label) on `/archive`, which is linked from the footer of every page.

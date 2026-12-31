@@ -226,3 +226,13 @@
 
 /* End breakpoints */
 /* End project specific */
+.archivedLabel {
+  display: inline;
+  float: right;
+  padding: 3px 5px;
+  margin: 5px;
+  border: 1px solid #616161;
+  border-radius: 5px;
+  font-size: 0.8em;
+  color: #a0a0a0;
+}
